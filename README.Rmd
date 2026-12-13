@@ -17,6 +17,7 @@ knitr::opts_chunk$set(
 ```
 
 <!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/drcTMB)](https://CRAN.R-project.org/package=drcTMB)
 [![R-CMD-check](https://github.com/daniel-gerhard/drcTMB/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/daniel-gerhard/drcTMB/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/daniel-gerhard/drcTMB/actions/workflows/pkgdown.yaml/badge.svg)](https://daniel-gerhard.github.io/drcTMB/)
 <!-- badges: end -->
@@ -64,6 +65,14 @@ benchmark doses for all of them.
   and the default approach of EFSA (2022) in a single call (`bmdefsa()`).
 
 ## Installation
+
+Install the released version from CRAN:
+
+```{r, eval = FALSE}
+install.packages("drcTMB")
+```
+
+or the development version from GitHub:
 
 ```{r, eval = FALSE}
 # install.packages("pak")
@@ -267,5 +276,6 @@ models, the families and the benchmark doses:
 vignette("drcTMB")
 ```
 
-To install the package with the vignette, use
+The CRAN version includes the vignette. To install the development version
+with the vignette, use
 `remotes::install_github("daniel-gerhard/drcTMB", build_vignettes = TRUE)`.
