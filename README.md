@@ -2,6 +2,7 @@ drcTMB
 ================
 
 <!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/drcTMB)](https://CRAN.R-project.org/package=drcTMB)
 [![R-CMD-check](https://github.com/daniel-gerhard/drcTMB/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/daniel-gerhard/drcTMB/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/daniel-gerhard/drcTMB/actions/workflows/pkgdown.yaml/badge.svg)](https://daniel-gerhard.github.io/drcTMB/)
 <!-- badges: end -->
@@ -53,6 +54,14 @@ effective doses and benchmark doses for all of them.
   call (`bmdefsa()`).
 
 ## Installation
+
+Install the released version from CRAN:
+
+``` r
+install.packages("drcTMB")
+```
+
+or the development version from GitHub:
 
 ``` r
 # install.packages("pak")
@@ -366,5 +375,6 @@ the models, the families and the benchmark doses:
 vignette("drcTMB")
 ```
 
-To install the package with the vignette, use
+The CRAN version includes the vignette. To install the development
+version with the vignette, use
 `remotes::install_github("daniel-gerhard/drcTMB", build_vignettes = TRUE)`.
