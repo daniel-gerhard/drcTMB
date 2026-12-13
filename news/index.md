@@ -2,6 +2,8 @@
 
 ## drcTMB 0.1.0
 
+CRAN release: 2026-12-12
+
 First release.
 
 ### Models and data

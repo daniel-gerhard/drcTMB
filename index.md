@@ -56,6 +56,15 @@ effective doses and benchmark doses for all of them.
 
 ## Installation
 
+Install the released version from CRAN:
+
+``` r
+
+install.packages("drcTMB")
+```
+
+or the development version from GitHub:
+
 ``` r
 
 # install.packages("pak")
@@ -397,5 +406,6 @@ the models, the families and the benchmark doses:
 vignette("drcTMB")
 ```
 
-To install the package with the vignette, use
+The CRAN version includes the vignette. To install the development
+version with the vignette, use
 `remotes::install_github("daniel-gerhard/drcTMB", build_vignettes = TRUE)`.

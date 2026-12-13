@@ -42,6 +42,6 @@ vmod <- drmTMB(effect ~ conc, data = vinclozolin, model = "loglogistic",
 # ED50 of the population curve, with profile likelihood interval
 confint(ed(vmod, 50, random = FALSE))
 #> Computing profile confidence intervals ...
-#>             2.5 %    97.5 %
-#> 50:lf1 0.03225858 0.0922736
+#>             2.5 %     97.5 %
+#> 50:lf1 0.03225858 0.09227341
 ```
